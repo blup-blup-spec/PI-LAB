@@ -1,0 +1,9 @@
+keys.yml
+*.key
+*.secret
+*.pem
+*.json
+*.eml
+cache.json
+__pycache__/
+Malware_Samples/

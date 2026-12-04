@@ -1,0 +1,13 @@
+[Unit]
+Description=Mail receiver
+After=network.target postfix.service
+
+[Service]
+User=zia
+ExecStart=/usr/bin/python3 /home/zia/receiver.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

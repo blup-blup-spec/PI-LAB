@@ -1,0 +1,42 @@
+# Change scores and lists here. No code change needed.
+verdict:
+  suspicious: 25
+  malicious: 60
+
+# Server names whose Authentication-Results you trust. Check this against your own mail headers.
+trusted_auth_servers: [mx.cloudflare.net]
+
+# Domains attackers like to imitate. Add your college or bank.
+protected_domains: [google.com, microsoft.com, paypal.com, amazon.in, firebx.online]
+
+url_shorteners: [bit.ly, tinyurl.com, t.co, goo.gl, is.gd, cutt.ly, rb.gy]
+risky_extensions: [exe, scr, js, jse, vbs, bat, cmd, ps1, hta, lnk, iso, img, jar, msi, docm, xlsm, pptm, html, htm, svg]
+
+urgency_words: [urgent, immediately, suspended, verify your account, password expires, act now, limited time]
+
+# Words looked for inside decoded (hidden) text
+decoded_keywords: [powershell, invoke-expression, downloadstring, wscript.shell, cmd.exe, "<script", eval(, document.cookie]
+
+scores:
+  reply_to_differs: 20
+  return_path_differs: 10
+  lookalike_domain: 35
+  punycode_domain: 25
+  spf_fail: 25
+  dkim_fail: 20
+  dmarc_fail: 30
+  auth_missing: 5
+  link_text_mismatch: 30
+  ip_address_link: 25
+  url_shortener: 15
+  at_sign_in_url: 20
+  urgency_language: 10
+  hidden_keyword: 35
+  risky_extension: 30
+  double_extension: 35
+  type_mismatch: 30
+  office_macro: 40
+  yara_match: 60
+  vt_malicious: 60
+  vt_some: 25
+  abusive_ip: 25
