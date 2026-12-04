@@ -93,7 +93,6 @@ everything else here, and it would keep working even if Wazuh were down. fail2ba
 | Wazuh agent ↔ manager | Pi ↔ Windows Docker | ✅ connected (`Active`) |
 | Wazuh dashboard | Windows, `https://localhost` | ✅ up (Docker: `wazuh-docker/single-node`) |
 | Victim VM + LimaCharlie on it | - | ⏳ not yet built |
-| Email alerting | Pi | ⏳ switched off |
 
 ---
 
@@ -239,7 +238,6 @@ malware samples, the dashboard password (`/etc/phishlab/dash.pass` on the Pi).
 
 - [ ] Victim VM behind the Pi as gateway, LimaCharlie sensor on it
 - [ ] Wire Suricata alerts into the Wazuh dashboard
-- [ ] Email/push alerting (nothing notifies you today, you have to open the dashboard)
 - [ ] Reserve the Windows PC's LAN IP in the router (agent reconnection breaks if it changes)
 - [ ] Move off the Wazuh `rc1` build to a stable release
 - [ ] Change the Wazuh and PhishLab default/generated passwords before any wider use
